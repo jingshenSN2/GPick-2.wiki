@@ -1,1 +1,0 @@
-[下一节：相关设定    Next page: Related Info](https://github.com/jingshenSN2/GPick-2/wiki/%E7%9B%B8%E5%85%B3%E8%AE%BE%E5%AE%9A-Related-info)
