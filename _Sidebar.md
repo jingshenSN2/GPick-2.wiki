@@ -4,7 +4,7 @@
 
 ## 主线镐 Trunk GPickaxe
 * [简介 Introduction](https://github.com/jingshenSN2/GPick-2/wiki/1.-%E4%B8%BB%E7%BA%BF%E9%95%90-Trunk-GPickaxe)
-* [相关数据 Relevant data](https://github.com/jingshenSN2/GPick-2/wiki/1.1-%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE-Relevant-data)
+* [相关设定 Related setting](https://github.com/jingshenSN2/GPick-2/wiki/1.1-%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE-Relevant-data)
 
 ## 支线镐 Branch GPickaxe
 * [简介 Introduction](https://github.com/jingshenSN2/GPick-2/wiki/2.-%E6%94%AF%E7%BA%BF%E9%95%90-Branch-GPickaxe)
