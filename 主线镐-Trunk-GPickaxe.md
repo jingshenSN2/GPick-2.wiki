@@ -12,9 +12,9 @@ There's 5 trunk gpickaxes in this mod.  They are wood → stone → iron → gol
 Mod changes the appearance of the durability bar for trunk gpickaxes.  It looks like a experience bar, the more you mining with the gpickaxes, the more the durability bar is filled (the durability is decreasing literally). 
 
 ***
-你意识到上天对这种逆天的能力有些不满，于是你将它们真正的外表隐藏在你过去使用的那几种镐的外壳之下。
+你意识到上天对这种逆天的能力有些不满，于是你将它们真正的外表隐藏在你过去使用的那几种镐的外壳之下，让它们看上去就像原版镐一样。
 
-This abnormal ability seems to cause anger from the LORD, so you hide their true faces under the old vanilla pickaxes.
+This abnormal ability seems to cause anger from the LORD, so you hide their true faces under the old vanilla pickaxes and make them look like the vanilla pickaxes.
 
 ***
 
