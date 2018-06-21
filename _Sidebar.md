@@ -7,5 +7,5 @@
 * [相关设定 Related info](https://github.com/jingshenSN2/GPick-2/wiki/%E7%9B%B8%E5%85%B3%E8%AE%BE%E5%AE%9A-Related-info)
 
 ## 支线镐 Branch GPickaxe
-* [简介 Introduction](https://github.com/jingshenSN2/GPick-2/wiki/2.-%E6%94%AF%E7%BA%BF%E9%95%90-Branch-GPickaxe)
+* [简介 Introduction](https://github.com/jingshenSN2/GPick-2/wiki/%E6%94%AF%E7%BA%BF%E9%95%90%E7%AE%80%E4%BB%8B-Introduction-to-branch-gpickaxe)
 * [玻璃镐 Glass GPick](https://github.com/jingshenSN2/GPick-2/wiki/2.1-%E7%8E%BB%E7%92%83%E9%95%90-Glass-GPick)
