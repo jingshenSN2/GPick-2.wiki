@@ -17,3 +17,5 @@ This abnormal ability seems to cause anger from the LORD, so you hide their true
 There are some mysterious existences named "mine soul" in the stones and ores.  When you mining with the god-forbidden gpickaxe, they twist around it and make it unsharp. Your dig speed slows down. 
 
 ***
+
+[下一节：相关设定    Next page: Related Info](https://github.com/jingshenSN2/GPick-2/wiki/%E7%9B%B8%E5%85%B3%E8%AE%BE%E5%AE%9A-Related-info)
