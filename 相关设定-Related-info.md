@@ -31,8 +31,8 @@ When the durability bar is fulfilled, the gpickaxe is destroyed and **its essent
 
 ***
 
-**用进化核心和相应的材料可以合成下一级的主线镐**，也可以合成[支线镐](https://github.com/jingshenSN2/GPick-2/wiki/2.-%E6%94%AF%E7%BA%BF%E9%95%90-Branch-GPickaxe)。
+**用进化核心和相应的材料可以合成下一级的主线镐**，也可以合成[支线镐](https://github.com/jingshenSN2/GPick-2/wiki/%E6%94%AF%E7%BA%BF%E9%95%90%E7%AE%80%E4%BB%8B-Introduction-to-branch-gpickaxe)。
 
-**You can craft the next trunk gpickaxe** and various [branch gpickaxes](https://github.com/jingshenSN2/GPick-2/wiki/2.-%E6%94%AF%E7%BA%BF%E9%95%90-Branch-GPickaxe) from the evolution core and some materials.
+**You can craft the next trunk gpickaxe** and various [branch gpickaxes](https://github.com/jingshenSN2/GPick-2/wiki/%E6%94%AF%E7%BA%BF%E9%95%90%E7%AE%80%E4%BB%8B-Introduction-to-branch-gpickaxe) from the evolution core and some materials.
 
 ***
