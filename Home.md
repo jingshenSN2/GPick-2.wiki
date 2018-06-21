@@ -1,8 +1,8 @@
-**欢迎来到GPickaxe2 wiki！**
+## **欢迎来到GPickaxe2 wiki！**
 
 A Minecraft Mod 1.12.2-14.23.3.2655
 
-**发布于 Release on**
+### **发布于 Release on**
 
 **[MCBBS](http://www.mcbbs.net/thread-795644-1-2.html) by [jingshen](http://www.mcbbs.net/home.php?mod=space&uid=1000281)**
 
