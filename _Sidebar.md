@@ -17,7 +17,7 @@
 * [Set out!](https://github.com/jingshenSN2/GPick-2/wiki/Set-Out)
 
 ## Trunk GPickaxe
-* [BackGround](https://github.com/jingshenSN2/GPick-2/wiki/BackGround)
+* [Background](https://github.com/jingshenSN2/GPick-2/wiki/BackGround)
 * [Related info](https://github.com/jingshenSN2/GPick-2/wiki/Related-info)
 
 ## Branch GPickaxe
