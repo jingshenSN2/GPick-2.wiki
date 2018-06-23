@@ -1,0 +1,1 @@
+You can craft various branch gpickaxes from the evolution cores. Each branch gpickaxe has different ability.
