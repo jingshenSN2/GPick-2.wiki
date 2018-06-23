@@ -10,6 +10,7 @@
 ## 支线镐
 * [简介](https://github.com/jingshenSN2/GPick-2/wiki/%E6%94%AF%E7%BA%BF%E9%95%90%E7%AE%80%E4%BB%8B)
 * [玻璃镐](https://github.com/jingshenSN2/GPick-2/wiki/%E7%8E%BB%E7%92%83%E9%95%90)
+* [炽炎镐](https://github.com/jingshenSN2/GPick-2/wiki/%E7%82%BD%E7%82%8E%E9%95%90)
 
 # English part
 ## Start
@@ -23,3 +24,5 @@
 ## Branch GPickaxe
 * [Introduction](https://github.com/jingshenSN2/GPick-2/wiki/Introduction-to-branch-gpickaxe)
 * [Glass GPick](https://github.com/jingshenSN2/GPick-2/wiki/Glass-GPick)
+* [Fire GPick](https://github.com/jingshenSN2/GPick-2/wiki/Fire-GPick)
+
