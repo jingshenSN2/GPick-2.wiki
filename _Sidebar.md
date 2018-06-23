@@ -1,7 +1,7 @@
 # 中文部分
 ## 开篇
 * [主页](https://github.com/jingshenSN2/GPick-2/wiki)
-* [踏上进化镐之旅](https://github.com/jingshenSN2/GPick-2/wiki/0.5-%E8%B8%8F%E4%B8%8A%E8%BF%9B%E5%8C%96%E9%95%90%E4%B9%8B%E6%97%85)
+* [踏上进化镐之旅](https://github.com/jingshenSN2/GPick-2/wiki/%E8%B8%8F%E4%B8%8A%E8%BF%9B%E5%8C%96%E9%95%90%E4%B9%8B%E6%97%85)
 
 ## 主线镐
 * [背景](https://github.com/jingshenSN2/GPick-2/wiki/%E8%83%8C%E6%99%AF)
