@@ -13,6 +13,7 @@
 * [炽炎镐](https://github.com/jingshenSN2/GPick-2/wiki/%E7%82%BD%E7%82%8E%E9%95%90)
 * [阳焱镐](https://github.com/jingshenSN2/GPick-2/wiki/%E9%98%B3%E7%84%B1%E9%95%90)
 * [逆变镐](https://github.com/jingshenSN2/GPick-2/wiki/%E9%80%86%E5%8F%98%E9%95%90)
+* [炉石镐](https://github.com/jingshenSN2/GPick-2/wiki/%E7%82%89%E7%9F%B3%E9%95%90)
 
 # English part
 ## Start
@@ -29,4 +30,5 @@
 * [Fire GPick](https://github.com/jingshenSN2/GPick-2/wiki/Fire-GPick)
 * [Advanced Fire GPick](https://github.com/jingshenSN2/GPick-2/wiki/Advanced-Fire-GPick)
 * [Reverse GPick](https://github.com/jingshenSN2/GPick-2/wiki/Reverse-GPick)
+* [Heartstone GPick](https://github.com/jingshenSN2/GPick-2/wiki/Heartstone-GPick)
 
